@@ -1,26 +1,23 @@
-# Mr Zealous PWA
+# Mr Zealous Cricket PWA
 
-Complete offline cricket tournament manager.
+A mobile-first cricket tournament PWA.
+
+## Install on phone
+1. Upload all files in this folder to a static HTTPS host such as GitHub Pages.
+2. Open the HTTPS site on the phone.
+3. Use the **Install** button when supported, or browser menu → **Add to Home screen**.
 
 ## Features
 - Unlimited groups and teams
-- Exactly 2 batsmen and 2 bowlers per team
-- 3 overs / 18 balls per innings
-- Wicket = -5 runs and innings continues
+- Exactly 2 batsmen + 2 bowlers per team
+- 3 overs / 18 legal balls per innings
+- Wicket = -5 runs; innings continues
 - Target and remaining balls
-- Points table and NRR
-- Most runs / wickets
-- Undo, match summary, sharing
-- Persistent local storage
-- Delete confirmations
-- Installable PWA and offline cache
+- Undo and delete confirmations
+- Persistent local tournament data
+- Offline service worker
+- Points and top run/wicket stats
+- Share the hosted link with friends
 
-## GitHub Pages
-1. Create a GitHub repository.
-2. Upload every file in this folder to the repository root.
-3. In GitHub: Settings → Pages → Deploy from branch → main / root.
-4. Open the generated HTTPS Pages link on a phone.
-5. Use the browser's Install/Add to Home Screen option.
-
-## Important data note
-Tournament data is stored locally in the browser (localStorage). It is not automatically synchronized between different phones. To share the app with friends, share the hosted link; each phone will have its own local tournament data.
+## Note
+Data is stored locally in each browser/device. A hosted PWA link lets friends install/use the app, but it does not automatically synchronize their separate devices. Cross-device live tournament syncing requires a backend/database.
